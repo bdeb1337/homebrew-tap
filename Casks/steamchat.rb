@@ -1,6 +1,6 @@
 cask "steamchat" do
-  version "0.2.1"
-  sha256 "ebffa4df10dfcc1ad6b9ac6a9b5ed11d4ef39ae511ed86a3a606f556c43ac7e8"
+  version "0.2.2"
+  sha256 "ed49d24474d196217b0f93ca77426a141c2b813578b56626ec206236e431ca65"
 
   url "https://github.com/bdeb1337/steamchat/releases/download/v#{version}/steamchat-#{version}-universal.dmg"
   name "steamchat"
@@ -11,6 +11,8 @@ cask "steamchat" do
     url :url
     strategy :github_latest
   end
+
+  depends_on :macos
 
   app "steamchat.app"
 
