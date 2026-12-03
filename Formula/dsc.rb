@@ -37,4 +37,8 @@ class Dsc < Formula
     EOS
     (bin/"dsc").chmod 0755
   end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/dsc --version")
+  end
 end
